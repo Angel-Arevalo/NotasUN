@@ -10,3 +10,4 @@ print(f"papa: {papa:.1f}")
 
 print(f"Avance: {aprovados/creditos_totales*100:.1f}%")
 print("Creditos cursados:", aprovados)
+print("Creditos faltantes:", creditos_totales - aprovados)
